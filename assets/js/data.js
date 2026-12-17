@@ -285,16 +285,21 @@ window.PORTFOLIO = {
       "tags": ["HTML", "CSS", "JavaScript", "Material 3"],
       "repo": "https://github.com/rakeshkumarpanda/brainy-bytes",
       "download": "",
-      "live": ""
+      "live": "https://rakeshkumarpanda.github.io/brainy-bytes/"
     },
     {
       "name": "Secure Online Exam",
       "kind": "Web application",
       "icon": "verified_user",
-      "summary": "An online examination system for running timed tests securely.",
-      "features": [],
-      "tags": [],
-      "repo": "",
+      "summary": "A role-based web app for running timed online exams with live AI proctoring, marking, result approval and an append-only audit log.",
+      "features": [
+        "Five roles: admin, faculty, evaluator, invigilator and student, with server-owned exam timers",
+        "AI duplicate check on question paper upload using sentence embeddings (precision 0.95, recall 0.90 on a labelled set)",
+        "In-browser YOLOv8 gadget detection flags phones, tablets, laptops and second screens with photo evidence for reviewers",
+        "110 API tests with about 91% coverage, plus Playwright end-to-end tests for every role"
+      ],
+      "tags": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "ONNX", "Docker", "Playwright"],
+      "repo": "https://github.com/rakeshkumarpanda/secure-online-exam-systems",
       "download": "",
       "live": ""
     }
