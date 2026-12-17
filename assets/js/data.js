@@ -252,7 +252,7 @@ window.PORTFOLIO = {
         "Choose Claude, ChatGPT, Gemini or a free local AI through Ollama. Speech to text runs locally with Whisper"
       ],
       "tags": ["Electron", "Python", "Whisper", "Claude", "Ollama", "GitHub Actions"],
-      "repo": "https://github.com/rakeshkumarpanda/lecture-note-taker-converter",
+      "repo": "",
       "download": "https://github.com/rakeshkumarpanda/lecture-note-taker-converter/releases/latest",
       "live": ""
     },
@@ -267,7 +267,7 @@ window.PORTFOLIO = {
         "Test tab checks your own locator, warns about fragile ones and suggests fixes"
       ],
       "tags": ["TypeScript", "Chrome Extension", "Selenium", "Playwright", "Vitest"],
-      "repo": "https://github.com/rakeshkumarpanda/locator-picker",
+      "repo": "",
       "download": "https://github.com/rakeshkumarpanda/locator-picker/raw/main/download/locator-picker-1.0.0.zip",
       "live": "",
       "privacy": "locator-picker/privacy.html"
@@ -283,7 +283,7 @@ window.PORTFOLIO = {
         "Practice problems and progress tracking, in a Material 3 design with light and dark themes"
       ],
       "tags": ["HTML", "CSS", "JavaScript", "Material 3"],
-      "repo": "https://github.com/rakeshkumarpanda/brainy-bytes",
+      "repo": "",
       "download": "",
       "live": "https://rakeshkumarpanda.github.io/brainy-bytes/"
     },
@@ -299,7 +299,7 @@ window.PORTFOLIO = {
         "110 API tests with about 91% coverage, plus Playwright end-to-end tests for every role"
       ],
       "tags": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "ONNX", "Docker", "Playwright"],
-      "repo": "https://github.com/rakeshkumarpanda/secure-online-exam-systems",
+      "repo": "",
       "download": "",
       "live": ""
     }
