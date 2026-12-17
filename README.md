@@ -6,6 +6,7 @@ A static portfolio site. No build step, no framework, no database. It runs on an
 - index.html : page structure and SEO tags (name, title, description)
 - assets/js/data.js : ALL website text. Edit this file to change content.
 - assets/js/main.js : renders data.js into the page. No need to edit.
+- After changing a CSS or JS file, bump the "?v=" date on its link in index.html so browsers load the new file instead of an old cached copy.
 - assets/css/style.css : Material Design 3 theme. Colours are the Material colour roles at the top (light and dark).
 - assets/resume/ : resume PDF and DOCX used by the Download button
 - assets/img/ : favicon and your profile photo
