@@ -6,6 +6,10 @@
   - To hide a project's code link, leave "repo" as "".
   - To add a profile photo, put it in assets/img/ and set
     profile.photo to "assets/img/your-photo.jpg".
+  - "builds" lists the products I made myself. Each "icon" is a Material
+    Symbols name. A new icon name must also be added to the icon list in
+    index.html (the Material Symbols link, in alphabetical order).
+  - Leave "live" or "download" as "" to hide that button.
   - After editing, refresh the page (or push to GitHub) to see changes.
   ============================================================
 */
@@ -231,6 +235,69 @@ window.PORTFOLIO = {
     "Regression, Smoke and Sanity Testing",
     "Defect Lifecycle Management",
     "QA Team Leadership and Mentoring"
+  ],
+  "buildsNote": {
+    "title": "Built with vibe coding",
+    "text": "I built every project in this section with vibe coding. I described each feature in plain words to AI coding assistants, steered the code they wrote, and then tested the result the way I test production software."
+  },
+  "builds": [
+    {
+      "name": "Lecture to Note Converter",
+      "kind": "Desktop app",
+      "icon": "mic",
+      "summary": "Records any class or meeting, or takes a lecture file, and turns it into deep study notes as a PDF in plain, simple English.",
+      "features": [
+        "Works with Teams, Zoom, Google Meet, Webex and any other app by recording the screen and computer sound",
+        "Notes include slide pictures, formulas, worked problems, every class question, a quiz and Anki flashcards",
+        "Choose Claude, ChatGPT, Gemini or a free local AI through Ollama. Speech to text runs locally with Whisper"
+      ],
+      "tags": ["Electron", "Python", "Whisper", "Claude", "Ollama", "GitHub Actions"],
+      "repo": "https://github.com/rakeshkumarpanda/lecture-note-taker-converter",
+      "download": "https://github.com/rakeshkumarpanda/lecture-note-taker-converter/releases/latest",
+      "live": ""
+    },
+    {
+      "name": "Locator Picker",
+      "kind": "Chrome extension",
+      "icon": "ads_click",
+      "summary": "Hover any element on a web page and get ready to paste Selenium and Playwright locators in Java, Python or JS/TS.",
+      "features": [
+        "Ranks locators by uniqueness and stability and marks the best one",
+        "Handles dropdowns, iframes and Shadow DOM, and builds Page Object classes from a form",
+        "Test tab checks your own locator, warns about fragile ones and suggests fixes"
+      ],
+      "tags": ["TypeScript", "Chrome Extension", "Selenium", "Playwright", "Vitest"],
+      "repo": "https://github.com/rakeshkumarpanda/locator-picker",
+      "download": "https://github.com/rakeshkumarpanda/locator-picker/raw/main/download/locator-picker-1.0.0.zip",
+      "live": "",
+      "privacy": "locator-picker/privacy.html"
+    },
+    {
+      "name": "Brainy Bytes",
+      "kind": "Learning website",
+      "icon": "psychology",
+      "summary": "Free, deep learning notes for computer science with animations, line by line code runs and practice problems.",
+      "features": [
+        "Subjects grouped by domain and category, with instant search (Ctrl K)",
+        "Animated explanations and step by step code runs",
+        "Practice problems and progress tracking, in a Material 3 design with light and dark themes"
+      ],
+      "tags": ["HTML", "CSS", "JavaScript", "Material 3"],
+      "repo": "https://github.com/rakeshkumarpanda/brainy-bytes",
+      "download": "",
+      "live": ""
+    },
+    {
+      "name": "Secure Online Exam",
+      "kind": "Web application",
+      "icon": "verified_user",
+      "summary": "An online examination system for running timed tests securely.",
+      "features": [],
+      "tags": [],
+      "repo": "",
+      "download": "",
+      "live": ""
+    }
   ],
   "projects": [
     {
